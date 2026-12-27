@@ -98,7 +98,7 @@ FPS counter.
 
 Working and tested end-to-end on an M1 MacBook Air (macOS 27, Command Line
 Tools only). Native macOS support is also proposed upstream in
-[PR #24](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP/pull/24).
+[PR #25](https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP/pull/25).
 Reports from other Apple Silicon Macs welcome.
 
 ## Credits
