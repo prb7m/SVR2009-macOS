@@ -1,3 +1,12 @@
+<p align="center"><img src="assets/banner.png" alt="SvR 2009 on macOS — native Apple Silicon, 60 fps, Metal" width="100%"></p>
+
+<p align="center">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-13.3%2B-black">
+  <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-M1%2B-blue">
+  <img alt="60 fps" src="https://img.shields.io/badge/60%20fps-Metal-red">
+  <img alt="Bring your own ISO" src="https://img.shields.io/badge/bring%20your%20own-ISO-grey">
+</p>
+
 # SvR 2009 on macOS
 
 Play **WWE SmackDown vs. Raw 2009** natively on an Apple Silicon Mac — no
