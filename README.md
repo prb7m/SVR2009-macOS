@@ -86,6 +86,33 @@ A controller works as on the console. Keyboard and mouse are on from the
 start; press **F1** in game for settings and controls, **F2** toggles the
 FPS counter.
 
+## Mods
+
+Mods go in the `mods` folder inside the app:
+
+```bash
+mkdir -p ~/Applications/"SvR 2009.app"/Contents/MacOS/mods
+```
+
+Extract each mod into its own folder in there, then switch mods on or off in game with **F5**. A mod with its own save never touches yours.
+
+### SVR09+ by yumboy11
+
+1. Download `SVR09+_1.1_yumboy11.7z` from [yumboy11's SmackTalks thread](https://smacktalks.org/forums/topic/79023-smackdown-vs-raw-2009-mod-xbox-360-version-11-released/).
+2. Extract it, then extract the `root.7z` inside it too:
+
+```bash
+brew install p7zip
+MODS=~/Applications/"SvR 2009.app"/Contents/MacOS/mods
+mkdir -p "$MODS"
+7z x ~/Downloads/SVR09+_1.1_yumboy11.7z -o"$MODS"
+7z x "$MODS/SVR09+_1.1_yumboy11/root.7z" -o"$MODS/SVR09+_1.1_yumboy11"
+```
+
+3. Launch the game. The corner says **1 mod on**; on first start it installs the mod's DLC and save itself.
+
+Skip the Xbox 360 steps in the mod's guide (xdelta patching, resigning the save, installing DLC, unlocking licences) — the port does those itself.
+
 ## Troubleshooting
 
 - **First entrance hitches briefly:** MoltenVK compiling pipelines. It
